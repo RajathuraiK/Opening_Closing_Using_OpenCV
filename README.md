@@ -58,6 +58,7 @@ Compare the original, opened, and closed images.
 ## Developed By
 
 **Name:** Rajathurai K
+
 **Register No:** 212225100036
 
 ## Output
